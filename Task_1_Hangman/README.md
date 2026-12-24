@@ -1,11 +1,39 @@
 # Task 1 - Hangman Word Guessing Game
 
-## Description
-A Python-based word guessing game.
+## Project Description
+A Python-based word guessing game where players
+guess a randomly selected hidden word.
 
 ## Objective
-To develop a console-based Hangman game
-using Python programming.
+To develop an interactive game using Python.
 
-## Technologies
-- Python
+## Technologies Used
+- Python 3
+- Random Module
+- Lists and Sets
+- Loops
+- Conditional Statements
+
+## Features
+- Random word selection
+- Six incorrect attempts
+- ASCII Hangman visualization
+- Duplicate guess protection
+- Input validation
+- Win and loss detection
+
+## How to Run
+1. Install Python 3.
+2. Download hangman.py.
+3. Run the command:
+
+   python hangman.py
+
+## Learning Outcomes
+- Python programming fundamentals
+- Problem-solving skills
+- Loops and conditions
+- User input handling
+
+## Internship
+DATHEON Python Programming Internship
